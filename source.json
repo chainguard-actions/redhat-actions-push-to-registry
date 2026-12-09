@@ -1,6 +1,16 @@
 {
   "owner": "redhat-actions",
   "repo": "push-to-registry",
-  "version": "",
-  "url": "https://github.com/redhat-actions/push-to-registry"
+  "version": "v3.0.1",
+  "commit_sha": "8574edeb4472e7345a0730cd12948183718000d3",
+  "url": "https://github.com/redhat-actions/push-to-registry",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/redhat-actions/push-to-registry/v3.0.1/sha256-7c1d062b7766f2db4903bfc81bc586dda614d5165855b40e08fa60a9e952d54b.tar.gz",
+    "sha256": "7c1d062b7766f2db4903bfc81bc586dda614d5165855b40e08fa60a9e952d54b",
+    "size_bytes": 570859
+  }
 }
